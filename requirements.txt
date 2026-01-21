@@ -1,0 +1,13 @@
+opencv-python
+numpy
+pandas
+scikit-image
+streamlit
+openpyxl
+fpdf
+plotly
+torch
+torchvision
+tifffile
+scipy
+Pillow
